@@ -38,7 +38,7 @@ function setup() {
   let scaleX = width / backgroundImg.width;
   let scaleY = height / backgroundImg.height;
   bg.scale = Math.max(scaleX, scaleY);
-  bg.velocityX = -3;
+  //bg.velocityX = -3;
 
   Player = createSprite(width / 2, height / 2);
   Player.scale = 0.4;
